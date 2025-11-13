@@ -3,5 +3,5 @@
 # azure-monitor-opentelemetry
 
 azure-functions
-pytest
-pytest-cov
+pytest-cov==4.1.0
+pytest==8.0.1
